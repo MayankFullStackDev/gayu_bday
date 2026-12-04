@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7e9ef">
+  <meta name="description" content="A little birthday world made with love for Chiku, from Mayank.">
+  <title>For Chiku, with love · Mayank</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="ambient" aria-hidden="true">
+    <div class="ambient__glow ambient__glow--one"></div>
+    <div class="ambient__glow ambient__glow--two"></div>
+    <div class="star-field" id="starField"></div>
+    <div class="petal-field" id="petalField"></div>
+  </div>
+
+  <section class="opening" id="opening" aria-labelledby="openingTitle">
+    <div class="opening__ornament opening__ornament--top" aria-hidden="true">✦　·　♡　·　✦</div>
+    <div class="opening__content">
+      <p class="eyebrow opening__eyebrow">A little something, just for you</p>
+      <h1 id="openingTitle">Hey Chiku! <span class="heart-pulse">♥</span></h1>
+      <p class="opening__copy">Someone has created a little magical<br class="desktop-break"> world just for you...</p>
+      <button class="button button--primary opening__button" id="openSurprise" type="button">
+        <span>Open Your Surprise</span><span aria-hidden="true">✧</span>
+      </button>
+      <p class="opening__signature">made with all my heart, by Mayank</p>
+    </div>
+    <div class="opening__ornament opening__ornament--bottom" aria-hidden="true">♡　❀　♡</div>
+    <span class="opening__spark opening__spark--one" aria-hidden="true">✧</span>
+    <span class="opening__spark opening__spark--two" aria-hidden="true">✦</span>
+    <span class="opening__spark opening__spark--three" aria-hidden="true">✧</span>
+  </section>
+
+  <main id="birthdayWorld" class="birthday-world" inert>
+    <header class="site-header">
+      <a class="wordmark" href="#home" aria-label="Back to the beginning">for my chiku <span>♡</span></a>
+      <a class="header-note" href="#letter">a note from Mayank <span aria-hidden="true">↗</span></a>
+    </header>
+
+    <section class="hero section-shell" id="home">
+      <div class="hero__copy reveal">
+        <p class="eyebrow"><span class="eyebrow__line"></span> the loveliest day of the year <span class="eyebrow__line"></span></p>
+        <h2>Happy birthday,<br><em>my Chiku!</em> <span class="hero__cake-emoji" aria-hidden="true">🎂</span></h2>
+        <p class="hero__description">Today is all about you, your smile and all the happiness you deserve.</p>
+        <a class="text-link" href="#letter">There's a little letter for you <span aria-hidden="true">↓</span></a>
+      </div>
+      <div class="hero-art reveal" aria-label="A little birthday cake surrounded by balloons and flowers">
+        <div class="hero-art__halo"></div>
+        <figure class="hero-portrait">
+          <img src="assets/chiku.png" alt="Chiku, glowing in her beautiful purple birthday outfit" fetchpriority="high">
+          <figcaption>my birthday girl <span aria-hidden="true">♡</span></figcaption>
+        </figure>
+        <span class="hero-art__star hero-art__star--one" aria-hidden="true">✦</span>
+        <span class="hero-art__star hero-art__star--two" aria-hidden="true">✧</span>
+        <span class="hero-art__star hero-art__star--three" aria-hidden="true">✦</span>
+        <span class="balloon balloon--pink" aria-hidden="true"></span>
+        <span class="balloon balloon--lilac" aria-hidden="true"></span>
+        <span class="balloon balloon--cream" aria-hidden="true"></span>
+        <span class="floating-heart floating-heart--one" aria-hidden="true">♥</span>
+        <span class="floating-heart floating-heart--two" aria-hidden="true">♥</span>
+        <span class="flower flower--one" aria-hidden="true">✿</span>
+        <span class="flower flower--two" aria-hidden="true">✿</span>
+        <div class="cake" aria-hidden="true">
+          <div class="cake__candles"><i></i><i></i><i></i></div>
+          <div class="cake__flame cake__flame--one"></div>
+          <div class="cake__flame cake__flame--two"></div>
+          <div class="cake__flame cake__flame--three"></div>
+          <div class="cake__top"></div>
+          <div class="cake__icing"></div>
+          <div class="cake__body"><span>♡</span><span>♡</span><span>♡</span></div>
+          <div class="cake__plate"></div>
+        </div>
+      </div>
+      <div class="hero__scroll" aria-hidden="true"><span></span> keep wandering</div>
+    </section>
+
+    <section class="letter-section section-shell" id="letter">
+      <div class="section-heading reveal">
+        <p class="eyebrow">a few words from my heart</p>
+        <h2>A letter, <em>for you</em></h2>
+        <p>Some feelings deserve more than a text message.</p>
+      </div>
+      <button class="envelope reveal" id="envelope" type="button" aria-expanded="false" aria-controls="loveLetter">
+        <span class="envelope__hint" id="envelopeHint">tap to open your letter</span>
+        <span class="envelope__back"></span>
+        <span class="letter-paper" id="loveLetter">
+          <span class="letter-paper__top">To my favourite person,</span>
+          <span class="letter-paper__body">Happy birthday, Chiku. I hope today finds you surrounded by the same warmth and happiness you give to everyone lucky enough to know you.<br><br>You have this beautiful way of making ordinary moments feel a little brighter. Your smile can soften a long day, your laughter is my favourite sound, and being close to you makes even the simplest things feel special.<br><br>I hope this new year brings you gentle mornings, exciting little adventures, dreams that come true, and countless reasons to smile. When life gets busy, I hope you always remember how deeply appreciated, cherished, and loved you are — not just today, but every day.<br><br>Thank you for being wonderfully, perfectly you. I’m so grateful I get to celebrate you. Here’s to your happiest chapter yet.<br><br><span class="letter-paper__signoff">All my love, always,<br><em>Mayank</em> <span>♡</span></span></span>
+        </span>
+        <span class="envelope__flap"></span>
+        <span class="envelope__front"></span>
+        <span class="envelope__seal" aria-hidden="true">M<span>♥</span>C</span>
+      </button>
+      <p class="letter-footnote reveal">a tiny keepsake, sealed with love <span aria-hidden="true">♡</span></p>
+    </section>
+
+    <section class="reasons-section section-shell" id="reasons">
+      <div class="section-heading reveal">
+        <p class="eyebrow">in case you ever need a reminder</p>
+        <h2>Why you're <em>my favourite</em></h2>
+        <p>Four little things (and a million more) that make you, you.</p>
+      </div>
+      <div class="reason-grid">
+        <article class="reason-card reason-card--rose reveal">
+          <span class="reason-card__number">01 / always</span>
+          <span class="reason-card__icon" aria-hidden="true">🌸</span>
+          <h3>Your beautiful smile</h3>
+          <p>My favourite kind of sunshine, even on the cloudiest days.</p>
+          <span class="reason-card__spark" aria-hidden="true">✧</span>
+        </article>
+        <article class="reason-card reason-card--lavender reveal">
+          <span class="reason-card__number">02 / endlessly</span>
+          <span class="reason-card__icon" aria-hidden="true">🦋</span>
+          <h3>Your cute nature</h3>
+          <p>Every little thing about you has a way of stealing my heart.</p>
+          <span class="reason-card__spark" aria-hidden="true">✧</span>
+        </article>
+        <article class="reason-card reason-card--cream reveal">
+          <span class="reason-card__number">03 / every day</span>
+          <span class="reason-card__icon" aria-hidden="true">❤️</span>
+          <h3>Your happiness</h3>
+          <p>Because seeing you happy will always be one of my wishes.</p>
+          <span class="reason-card__spark" aria-hidden="true">✧</span>
+        </article>
+        <article class="reason-card reason-card--peach reveal">
+          <span class="reason-card__number">04 / just because</span>
+          <span class="reason-card__icon" aria-hidden="true">✨</span>
+          <h3>Your special presence</h3>
+          <p>The world feels a little more lovely whenever you're in it.</p>
+          <span class="reason-card__spark" aria-hidden="true">✧</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="final-section" id="finale">
+      <div class="final-section__glow" aria-hidden="true"></div>
+      <span class="final-heart final-heart--one" aria-hidden="true">♥</span>
+      <span class="final-heart final-heart--two" aria-hidden="true">♥</span>
+      <span class="final-spark final-spark--one" aria-hidden="true">✦</span>
+      <span class="final-spark final-spark--two" aria-hidden="true">✧</span>
+      <div class="final-section__content reveal">
+        <p class="eyebrow">before you go...</p>
+        <h2>One more thing,<br><em>Chiku...</em> <span>♥</span></h2>
+        <p class="final-section__message">May your life always be filled with happiness, beautiful memories and endless reasons to smile.</p>
+        <div class="final-section__divider"><span>✦</span><i></i><span>♡</span><i></i><span>✦</span></div>
+        <p class="final-section__birthday">Happy birthday,<br><em>my Chiku!</em> 🎂</p>
+        <p class="final-section__signoff">With love, your Mayank <span>♥</span></p>
+        <button class="button button--outline" id="replayButton" type="button"><span aria-hidden="true">↺</span> Relive the magic</button>
+      </div>
+      <footer class="footer">made for you, with all my love <span>♡</span></footer>
+    </section>
+  </main>
+
+  <aside class="music-player" id="musicPlayer" aria-label="Birthday music player">
+    <button class="music-player__toggle" id="playMusic" type="button" aria-label="Play music" aria-pressed="false">
+      <span class="music-player__play-icon" aria-hidden="true">▶</span>
+    </button>
+    <div class="music-player__meta">
+      <span class="music-player__title">a little birthday melody</span>
+      <span class="music-player__state" id="musicState" aria-live="polite">made for this moment</span>
+    </div>
+    <div class="visualizer" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+    <button class="music-player__mute" id="muteMusic" type="button" aria-label="Mute music" aria-pressed="false">♫</button>
+    <audio id="birthdayMusic" loop preload="none">
+      <source src="assets/romantic-music.mp3" type="audio/mpeg">
+    </audio>
+  </aside>
+
+  <div class="confetti-layer" id="confettiLayer" aria-hidden="true"></div>
+</body>
+</html>
