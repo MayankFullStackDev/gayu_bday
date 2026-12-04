@@ -26,12 +26,13 @@ git push -u origin main
 
 ## GitHub Pages
 
-To publish the built site, run:
+The production build is published on the `gh-pages` branch. To serve it:
 
-```bash
-npm run deploy
-```
+1. Open this repository's **Settings → Pages**.
+2. Under **Build and deployment**, choose **Deploy from a branch**.
+3. Select the `gh-pages` branch and `/(root)`, then save.
+4. Wait for the deployment. The site URL is:
 
-Then open the repository's **Settings → Pages**. Under **Build and deployment**, choose **Deploy from a branch**, select `gh-pages` and `/(root)`, then save. Once the deployment completes, the site URL is:
+   `https://mayankfullstackdev.github.io/gayu_bday/`
 
-`https://mayankfullstackdev.github.io/gayu_bday/`
+Choose `gh-pages`, not `main`: the main branch contains the React/Vite source, while `gh-pages` contains the built static files. For future site updates, rebuild with `npm run build` and publish the generated `dist/` contents to `gh-pages` with a normal commit and push; do not force-push.
