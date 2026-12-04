@@ -13,30 +13,25 @@ npm run dev
 
 Open the local URL printed by Vite. Create a production build with `npm run build`; preview it with `npm run preview`.
 
-## Publish on GitHub Pages
+## Push future website changes
 
-1. Create a **public**, empty GitHub repository (for example, `chiku-birthday`).
-2. In this project folder, replace the username and repository name below, then push the source to `main`:
+This project is connected to `https://github.com/MayankFullStackDev/gayu_bday.git` on `main`. Fetch before adding and pushing updates:
 
-   ```bash
-   git init -b main
-   git add .
-   git commit -m "Create Chiku birthday surprise"
-   git remote add origin https://github.com/YOUR-GITHUB-USERNAME/YOUR-REPOSITORY-NAME.git
-   git push -u origin main
-   ```
+```bash
+git pull --ff-only origin main
+git add .
+git commit -m "Update Chiku Birthday Surprise Website"
+git push -u origin main
+```
 
-3. Install dependencies and publish the built site:
+## GitHub Pages
 
-   ```bash
-   npm install
-   npm run deploy
-   ```
+To publish the built site, run:
 
-   `npm run deploy` builds the site and publishes `dist/` to a `gh-pages` branch. The first run may ask you to authenticate Git with GitHub.
-4. In the GitHub repository, open **Settings → Pages**. Under **Build and deployment**, choose **Deploy from a branch**, select `gh-pages` and `/(root)`, then save.
-5. After the Pages deployment finishes, your site URL will be:
+```bash
+npm run deploy
+```
 
-   `https://YOUR-GITHUB-USERNAME.github.io/YOUR-REPOSITORY-NAME/`
+Then open the repository's **Settings → Pages**. Under **Build and deployment**, choose **Deploy from a branch**, select `gh-pages` and `/(root)`, then save. Once the deployment completes, the site URL is:
 
-   GitHub also displays the published URL in **Settings → Pages**. A live URL cannot be claimed until the site is published to your GitHub repository.
+`https://mayankfullstackdev.github.io/gayu_bday/`
